@@ -10,7 +10,7 @@ Designed for Software Composition Analysis (SCA) workflows where multi-project a
 
 ## The problem
 
-When generating an SBOM for a multi-project .NET solution, cdxgen may produce separate project dependency subtrees without linking them to the main BOM component.
+When generating SBOMs for multi-project applications, tools such as cdxgen may produce separate dependency subgraphs without linking them to the root BOM component, regardless of the programming language or technology stack.
 
 The components and their individual dependency relationships can still be present in the document. However, the disconnected subtrees may not be reachable from the BOM root, resulting in an incomplete dependency graph in Dependency-Track.
 
